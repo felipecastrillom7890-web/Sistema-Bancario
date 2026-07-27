@@ -1,169 +1,315 @@
 # 🏦 Sistema Bancario
 
-## 📌 Información del proyecto
-
-**Nombre del proyecto:** Sistema Bancario  
-**Programa:** Análisis y Desarrollo de Software (ADSO)  
-**Número de ficha:** 3406451  
+![Python](https://img.shields.io/badge/Python-3-blue)
+![Git](https://img.shields.io/badge/Git-Control%20de%20Versiones-orange)
+![GitHub](https://img.shields.io/badge/GitHub-Repositorio-black)
 
 ---
 
-## 👥 Integrantes
+# 📌 Información del proyecto
 
-### 👨‍💻 Felipe Lozano Castrillón
+**Nombre del proyecto:** Sistema Bancario
+**Programa de formación:** Análisis y Desarrollo de Software (ADSO)
+**Número de ficha:** 3406451
+**Lenguaje de programación:** Python
 
-**Rol dentro del proyecto:**
+---
 
-- Desarrollo del módulo de clientes.
-- Creación del CRUD de clientes.
-- Implementación del almacenamiento de información mediante archivos JSON.
-- Manejo de ramas y commits utilizando Git Flow.
+# 👥 Integrantes del proyecto
 
+## 👨‍💻 Felipe Lozano Castrillón
 
-### 👩‍💻 Karen Gabriela Barrera Cogollos
+**Responsabilidades:**
 
-**Rol dentro del proyecto:**
+* Desarrollo del módulo de gestión de clientes.
+* Creación del CRUD completo de clientes.
+* Implementación de validaciones de información.
+* Manejo de almacenamiento mediante archivos JSON.
+* Organización del código utilizando Programación Orientada a Objetos.
+* Gestión de ramas y commits mediante Git Flow.
 
-- Desarrollo del módulo de gestión de cuentas.
-- Integración de funcionalidades del sistema.
-- Participación en el control de versiones utilizando Git y GitHub.
+---
 
+## 👩‍💻 Karen Gabriela Barrera Cogollos
+
+**Responsabilidades:**
+
+* Desarrollo del módulo de gestión de cuentas bancarias.
+* Implementación de operaciones financieras básicas.
+* Creación de funcionalidades para cuentas.
+* Integración del módulo de cuentas con el sistema principal.
+* Participación en el control de versiones utilizando Git y GitHub.
 
 ---
 
 # 📖 Descripción del proyecto
 
-El Sistema Bancario es una aplicación desarrollada en Python que permite gestionar procesos básicos de una entidad financiera.
+El Sistema Bancario es una aplicación desarrollada en Python que permite administrar información básica de una entidad financiera.
 
-El sistema fue creado aplicando Programación Orientada a Objetos (POO), almacenamiento de información mediante archivos JSON y control de versiones con Git Flow para permitir el trabajo colaborativo entre los integrantes del equipo.
+El sistema permite gestionar clientes, crear cuentas bancarias y realizar operaciones como consulta de saldo, consignaciones y retiros.
 
-El objetivo principal es administrar clientes, cuentas bancarias y operaciones financieras básicas dentro de un sistema organizado y funcional.
-
+El proyecto fue desarrollado aplicando principios de Programación Orientada a Objetos (POO), separación de responsabilidades mediante modelos y controladores, almacenamiento persistente mediante archivos JSON y metodología Git Flow para facilitar el trabajo colaborativo.
 
 ---
 
 # 🎯 Objetivo general
 
-Desarrollar un sistema de información bancario básico que permita gestionar clientes y cuentas, aplicando buenas prácticas de programación, organización del código y trabajo colaborativo mediante herramientas de control de versiones.
+Desarrollar un sistema de información bancario básico que permita gestionar clientes y cuentas financieras, aplicando buenas prácticas de programación, organización del código y herramientas de control de versiones.
 
+---
+
+# 🎯 Objetivos específicos
+
+* Implementar un módulo CRUD para la gestión de clientes.
+* Crear un módulo para administración de cuentas bancarias.
+* Aplicar conceptos de Programación Orientada a Objetos.
+* Utilizar archivos JSON para almacenar información.
+* Implementar una estructura organizada del proyecto.
+* Aplicar Git Flow para el trabajo colaborativo.
 
 ---
 
 # 🚀 Funcionalidades del sistema
 
-## 👤 Gestión de clientes
+## 👤 Módulo de clientes
 
 El sistema permite:
 
-✅ Registrar clientes.  
-✅ Consultar clientes registrados.  
-✅ Buscar clientes por documento.  
-✅ Editar información de clientes.  
-✅ Eliminar clientes.  
+✅ Registrar clientes.
+✅ Listar clientes registrados.
+✅ Buscar clientes mediante documento.
+✅ Editar información de clientes.
+✅ Eliminar clientes.
 
+### Información almacenada:
 
-Información almacenada del cliente:
-
-- Documento.
-- Nombre.
-- Apellido.
-- Fecha de nacimiento.
-- Género.
-- Correo electrónico.
-- Teléfono.
-- Dirección.
-- Ciudad.
-
+* Documento.
+* Nombre.
+* Apellido.
+* Fecha de nacimiento.
+* Género.
+* Correo electrónico.
+* Teléfono.
+* Dirección.
+* Ciudad.
 
 ---
 
-## 💳 Gestión de cuentas
+# 💳 Módulo de cuentas bancarias
 
 El sistema permite:
 
-✅ Crear cuentas bancarias.  
-✅ Asociar cuentas a clientes.  
-✅ Consultar información de cuentas.
-
+✅ Crear cuentas bancarias.
+✅ Asociar cuentas con clientes.
+✅ Consultar cuentas registradas.
+✅ Consultar saldo disponible.
 
 ---
 
-## 💰 Operaciones bancarias
+# 💰 Operaciones financieras
 
-Funcionalidades proyectadas:
+Actualmente el sistema permite:
 
-✅ Consulta de saldo.  
-✅ Consignaciones.  
-✅ Retiros.  
-✅ Transferencias.
-
+✅ Consultar saldo.
+✅ Realizar consignaciones.
+✅ Realizar retiros.
+✅ Validar disponibilidad de saldo.
 
 ---
 
 # 🛠️ Tecnologías utilizadas
 
-- Python 3.
-- Programación Orientada a Objetos (POO).
-- Archivos JSON para almacenamiento de datos.
-- Git.
-- GitHub.
-- Metodología Git Flow.
+## Lenguaje
 
+* Python 3.
+
+## Programación
+
+* Programación Orientada a Objetos (POO).
+
+## Almacenamiento
+
+* Archivos JSON.
+
+## Control de versiones
+
+* Git.
+* GitHub.
+* Git Flow.
 
 ---
 
 # 📂 Estructura del proyecto
+
+```text
 Sistema-Bancario/
 
 │── main.py
-
-│── models/
-│ ├── cliente.py
-│ └── cuenta.py
-
-│── controllers/
-│ ├── cliente_controller.py
-│ └── cuenta_controller.py
-
-│── data/
-│ ├── clientes.json
-│ └── cuentas.json
-
 │── README.md
+│── .gitignore
+
+│
+├── controllers/
+│   ├── cliente_controller.py
+│   └── cuenta_controller.py
+
+│
+├── models/
+│   ├── cliente.py
+│   └── cuenta.py
+
+│
+└── data/
+    ├── clientes.json
+    └── cuentas.json
+```
+
+---
+
+# 🏗️ Arquitectura del sistema
+
+El proyecto utiliza una estructura organizada por capas:
+
+## Models
+
+Contiene las clases principales del sistema.
+
+Ejemplo:
+
+* Cliente.
+* Cuenta.
+
+## Controllers
+
+Contiene la lógica del sistema.
+
+Ejemplo:
+
+* Registro de clientes.
+* Gestión de cuentas.
+* Operaciones bancarias.
+
+## Data
+
+Contiene los archivos utilizados para almacenar información.
+
+Ejemplo:
+
+* clientes.json
+* cuentas.json
+
+## Main
+
+Archivo principal encargado de ejecutar la aplicación.
 
 ---
 
 # 🌿 Control de versiones Git Flow
 
-Para el desarrollo del proyecto se utilizó la metodología Git Flow.
+Durante el desarrollo se utilizaron diferentes ramas:
 
-## Ramas utilizadas:
+## main
 
-### main
+Contiene la versión estable y final del proyecto.
 
-Contiene las versiones estables y listas para entrega del sistema.
+## develop
 
+Rama utilizada para integrar funcionalidades antes de pasar a producción.
 
-### develop
+## feature/registro-clientes
 
-Rama utilizada para integrar las funcionalidades desarrolladas por los integrantes.
+Rama encargada del desarrollo del CRUD de clientes.
 
-
-### feature/registro-clientes
-
-Rama encargada del desarrollo del módulo CRUD de clientes.
-
-
-### feature/gestion-cuentas
+## feature/gestion-cuentas
 
 Rama encargada del desarrollo del módulo de cuentas bancarias.
 
-
 ---
 
-# 📥 Instalación del proyecto
+# 📥 Instalación y ejecución
 
 ## 1. Clonar el repositorio
 
 ```bash
 git clone https://github.com/felipecastrillom7890-web/Sistema-Bancario.git
+```
+
+## 2. Entrar al proyecto
+
+```bash
+cd Sistema-Bancario
+```
+
+## 3. Ejecutar la aplicación
+
+```bash
+python main.py
+```
+
+---
+
+# 🖥️ Menú principal del sistema
+
+Al ejecutar el programa se muestran las siguientes opciones:
+
+```text
+1. Registrar cliente
+2. Listar clientes
+3. Buscar cliente
+4. Editar cliente
+5. Eliminar cliente
+6. Crear cuenta
+7. Consultar saldo
+8. Consignar dinero
+9. Retirar dinero
+10. Listar cuentas
+11. Salir
+```
+
+---
+
+# 🧪 Pruebas realizadas
+
+Se realizaron pruebas de funcionamiento:
+
+✅ Registro de clientes.
+✅ Consulta de clientes.
+✅ Edición y eliminación de información.
+✅ Creación de cuentas.
+✅ Consulta de saldo.
+✅ Consignaciones.
+✅ Retiros.
+
+---
+
+# 📸 Evidencias del proyecto
+
+Se incluyen evidencias de:
+
+* Desarrollo del código.
+* Ejecución del sistema.
+* Manejo de ramas Git.
+* Pull Requests.
+* Integración de módulos.
+* Repositorio GitHub.
+
+---
+
+# 📌 Estado actual del proyecto
+
+El proyecto cuenta actualmente con:
+
+✅ CRUD completo de clientes.
+✅ Gestión de cuentas bancarias.
+✅ Operaciones financieras básicas.
+✅ Persistencia mediante archivos JSON.
+✅ Arquitectura organizada.
+✅ Trabajo colaborativo mediante Git Flow.
+
+---
+
+# 📚 Conclusión
+
+El desarrollo del Sistema Bancario permitió aplicar conocimientos adquiridos durante la formación ADSO relacionados con programación, estructuras de software, almacenamiento de información y control de versiones.
+
+El proyecto representa una solución organizada para la administración básica de clientes y cuentas bancarias, dejando una base preparada para futuras mejoras y ampliaciones del sistema.
