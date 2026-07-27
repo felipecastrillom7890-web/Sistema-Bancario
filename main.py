@@ -1,4 +1,4 @@
-```python
+python
 from controllers.cliente_controller import ClienteController
 
 from controllers.cuenta_controller import (
@@ -138,4 +138,3 @@ while True:
     else:
 
         print("\n❌ Opción no válida. Intente nuevamente.")
-```
