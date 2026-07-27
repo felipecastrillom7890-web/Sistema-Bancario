@@ -92,4 +92,4 @@ def listar_cuentas():
         print(f"Número: {cuenta['numero']}")
         print(f"Cliente: {cuenta['cliente']}")
         print(f"Saldo: {cuenta['saldo']}")
-        print("-" * 30)
+        print("-" * 30)git status
